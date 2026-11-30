@@ -1,7 +1,10 @@
 {
-  "versionCode": 213,
-  "versionName": "v25",
+  "versionCode": 479648,
+  "versionName": "build_2026.11.29-2308",
   "url": "https://github.com/lkrobacena/sintonia-update/releases/download/apk/Sintonia.apk",
-  "notes": "Nova versao",
-  "force": false
+  "notes": "Correções de sincronização e memória. APK universal ARMv7/ARM64, 30,4% menor.",
+  "force": true,
+  "update": true,
+  "version": "build_2026.11.29-2308",
+  "update_url": "https://github.com/lkrobacena/sintonia-update/releases/download/apk/Sintonia.apk"
 }
