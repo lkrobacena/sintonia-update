@@ -1,10 +1,10 @@
 {
-  "versionCode": 483261,
-  "versionName": "build_2026.12.02-1121",
+  "versionCode": 483269,
+  "versionName": "build_2026.12.02-1129",
   "url": "https://github.com/lkrobacena/sintonia-update/releases/download/apk/Sintonia.apk",
-  "notes": "Corrigido F para entrar como motorista quando o banco está livre; corrigido boost de corrida residual que acelerava a natação. APK ARMv7/ARM64.",
+  "notes": "F corrigido para entrar como motorista quando o banco está livre; natação sem boost de corrida residual; mobilador ligado automaticamente ao carregar a configuração após reinício/crash. Release ARMv7/ARM64.",
   "force": true,
   "update": true,
-  "version": "build_2026.12.02-1121",
+  "version": "build_2026.12.02-1129",
   "update_url": "https://github.com/lkrobacena/sintonia-update/releases/download/apk/Sintonia.apk"
 }
