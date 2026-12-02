@@ -1,10 +1,10 @@
 {
-  "versionCode": 479648,
-  "versionName": "build_2026.11.29-2308",
+  "versionCode": 483203,
+  "versionName": "build_2026.12.02-1023",
   "url": "https://github.com/lkrobacena/sintonia-update/releases/download/apk/Sintonia.apk",
-  "notes": "Correções de sincronização e memória. APK universal ARMv7/ARM64, 30,4% menor.",
+  "notes": "Removido o recurso experimental de pet local que causava crash. APK release ARMv7/ARM64.",
   "force": true,
   "update": true,
-  "version": "build_2026.11.29-2308",
+  "version": "build_2026.12.02-1023",
   "update_url": "https://github.com/lkrobacena/sintonia-update/releases/download/apk/Sintonia.apk"
 }
