@@ -1,10 +1,10 @@
 {
-  "versionCode": 483203,
-  "versionName": "build_2026.12.02-1023",
+  "versionCode": 483261,
+  "versionName": "build_2026.12.02-1121",
   "url": "https://github.com/lkrobacena/sintonia-update/releases/download/apk/Sintonia.apk",
-  "notes": "Removido o recurso experimental de pet local que causava crash. APK release ARMv7/ARM64.",
+  "notes": "Corrigido F para entrar como motorista quando o banco está livre; corrigido boost de corrida residual que acelerava a natação. APK ARMv7/ARM64.",
   "force": true,
   "update": true,
-  "version": "build_2026.12.02-1023",
+  "version": "build_2026.12.02-1121",
   "update_url": "https://github.com/lkrobacena/sintonia-update/releases/download/apk/Sintonia.apk"
 }
